@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nochebuena en el cole: lo que vio la abuela por la tele</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Bungee&family=Kaushan+Script&family=Open+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#1d1a3c;--navy2:#2b2757;--navy3:#3a3670;--blue:#93c0e3;--blue-d:#5d9acb;--sky:#e8f2fa;--ink:#262445;--mut:#5a5880;--gold:#f2b84b;--gold-d:#c9801c;--red:#d93a3a;--g:clamp(16px,4vw,32px);--ease:cubic-bezier(.2,.7,.2,1);--blink:2.4s;--glow:#93c0e3}
+*,*::before,*::after{box-sizing:border-box}
+html{background:var(--navy);-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--navy);color:#fff;font:400 16px/1.6 'Open Sans',system-ui,Arial,sans-serif;overflow-x:hidden}
+h1,h2,h3,p,ul,figure{margin:0;padding:0}ul{list-style:none}
+button{font:inherit;color:inherit;cursor:pointer}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.wrap{width:100%;max-width:1180px;margin:0 auto;padding-inline:max(16px,var(--g))}
+.rv{animation:up .8s var(--ease) backwards}
+@keyframes up{from{opacity:0;transform:translateY(16px)}}
+
+/* ───────── Cabecera ───────── */
+.hero{position:relative;overflow:hidden;isolation:isolate;text-align:center;padding:clamp(34px,6vw,72px) 0 clamp(18px,3vw,30px);background:linear-gradient(180deg,#14122e 0%,var(--navy) 100%)}
+.hero::before{content:"";position:absolute;z-index:-1;right:-8%;top:-40%;width:clamp(280px,44vw,560px);aspect-ratio:1;border-radius:50%;background:var(--blue);opacity:.11}
+.hero::after{content:"";position:absolute;z-index:-1;left:-10%;bottom:-60%;width:clamp(240px,36vw,460px);aspect-ratio:1;border-radius:50%;background:#fff;opacity:.05}
+.kick{display:inline-flex;align-items:center;gap:.8rem;font-weight:800;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--blue)}
+.kick i{display:inline-block;width:2rem;height:3px;border-radius:3px;background:var(--blue)}
+h1{margin:1rem auto 0;max-width:20ch;font-weight:800;font-size:clamp(2rem,5.6vw,3.8rem);line-height:1.06;letter-spacing:-.02em;text-wrap:balance}
+h1 em{font-style:normal;color:var(--blue)}
+.lede{margin:1.1rem auto 0;max-width:52ch;font-size:clamp(1rem,1rem + .35vw,1.2rem);color:#dbe9f5;text-wrap:pretty}
+.flecha{display:inline-flex;margin-top:1.2rem;color:var(--blue);animation:bote 1.6s ease-in-out infinite}
+.flecha svg{width:28px;height:28px}
+@keyframes bote{50%{transform:translateY(6px)}}
+
+/* ───────── Salón ───────── */
+.luces{position:relative;height:clamp(46px,7vw,84px);margin-bottom:-6px}
+.luces svg{position:absolute;inset:0;width:100%;height:100%}
+.bulb{animation:parp var(--blink) ease-in-out infinite;animation-delay:calc(var(--k)*.27s);transform-box:fill-box;transform-origin:center}
+@keyframes parp{0%,100%{opacity:1;filter:drop-shadow(0 0 5px currentColor)}50%{opacity:.35;filter:none}}
+.salon{position:relative;display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,3fr) minmax(0,.7fr);gap:clamp(10px,2vw,28px);align-items:end;padding-top:22px}
+.dec-izq,.dec-der{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:14px;min-width:0}
+.dec-izq svg,.dec-der>svg{width:100%;height:auto;display:block;overflow:visible}
+.maleta{width:62%!important}
+
+/* Tele (réplica de la del escenario) */
+.tvwrap{position:relative;min-width:0}
+.tv{position:relative;padding:clamp(10px,1.6vw,18px);border-radius:26px;background:linear-gradient(145deg,#f7c966 0%,#cf8a22 48%,#eeb04e 100%);box-shadow:0 34px 60px -26px rgba(0,0,0,.75),inset 0 0 0 2px rgba(255,255,255,.4)}
+.tv::before{content:"";position:absolute;left:50%;top:-20px;width:96px;height:30px;transform:translateX(-50%);border:11px solid #d9922c;border-bottom:0;border-radius:44px 44px 0 0}
+.tv::after{content:"";position:absolute;inset:0;border-radius:26px;pointer-events:none;background:radial-gradient(circle at 14% 22%,rgba(255,255,255,.7) 0 1.2px,transparent 2px),radial-gradient(circle at 68% 12%,rgba(255,255,255,.6) 0 1.2px,transparent 2px),radial-gradient(circle at 84% 78%,rgba(255,255,255,.6) 0 1.2px,transparent 2px),radial-gradient(circle at 30% 90%,rgba(255,255,255,.55) 0 1.2px,transparent 2px);background-size:90px 70px,110px 90px,80px 100px,120px 80px}
+.tv-grid{position:relative;z-index:1;display:grid;grid-template-columns:minmax(0,1fr) clamp(70px,9vw,104px);gap:clamp(8px,1.4vw,16px)}
+.cristal{position:relative;padding:clamp(6px,1vw,10px);border-radius:16px;background:#0a0919;box-shadow:inset 0 0 0 2px rgba(255,255,255,.08)}
+.screen{position:relative;aspect-ratio:3/2;overflow:hidden;border-radius:10px;background:#05060f;isolation:isolate}
+.screen::after{content:"";position:absolute;inset:0;z-index:9;pointer-events:none;background:repeating-linear-gradient(180deg,rgba(255,255,255,.035) 0 1px,transparent 1px 3px),radial-gradient(120% 100% at 50% 40%,transparent 55%,rgba(0,0,0,.45) 100%)}
+.tv-lado{display:flex;flex-direction:column;align-items:center;gap:clamp(8px,1.4vw,14px);padding-top:4px}
+.mandos{display:flex;gap:10px}
+.knob{width:clamp(26px,3.6vw,38px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#3a3555,#0f0d20 70%);box-shadow:0 3px 0 rgba(0,0,0,.35),inset 0 0 0 3px #c9801c;position:relative;transition:transform .5s var(--ease)}
+.knob::after{content:"";position:absolute;left:50%;top:14%;width:3px;height:30%;margin-left:-1.5px;border-radius:3px;background:#f2b84b}
+.nums{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(3px,.6vw,6px);width:100%}
+.nums button,.m-pad button{border:0;padding:0;border-radius:7px;background:#8a5410;color:#ffe9b6;font:700 clamp(.7rem,1.2vw,.92rem)/1 'Open Sans',sans-serif;aspect-ratio:1.15;display:grid;place-items:center;box-shadow:0 2px 0 rgba(0,0,0,.3);transition:background .2s,transform .15s}
+.nums button:hover{background:#5d380a}
+.nums button[aria-pressed="true"]{background:var(--navy);color:var(--blue)}
+.rejilla{width:100%;height:6px;border-radius:4px;background:#8a5410;box-shadow:0 1px 0 rgba(255,255,255,.35)}
+.mueble{height:clamp(22px,3vw,34px);margin:6px 4% 0;border-radius:6px 6px 0 0;background:linear-gradient(180deg,#8a5a34,#5a3720);box-shadow:0 14px 24px -10px rgba(0,0,0,.6);position:relative}
+.mueble::after{content:"";position:absolute;left:10%;right:10%;top:50%;height:2px;background:rgba(0,0,0,.25)}
+
+/* Capas de la pantalla */
+.off{position:absolute;inset:0;z-index:7;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(8px,2.2vw,22px);background:radial-gradient(120% 100% at 30% 20%,#1a1830 0%,#06060f 60%)}
+.off::before{content:"";position:absolute;inset:0;background:linear-gradient(115deg,rgba(255,255,255,.1) 0 22%,transparent 22.2%);pointer-events:none}
+.rotulo{position:relative;text-align:center;line-height:1;margin-top:clamp(-6px,-1vw,0px)}
+.rotulo .espw{position:relative;display:inline-block;transform:rotate(-4deg);font-size:clamp(1.7rem,7.4vw,3.8rem)}
+.rotulo .esp{display:block;font-family:'Kaushan Script','Brush Script MT',cursive;color:#fff;font-size:1em;text-shadow:0 0 14px rgba(255,255,255,.25)}
+.rotulo .nav{display:block;margin-top:.1em;font-family:'Alfa Slab One',Georgia,serif;font-size:clamp(1.6rem,7vw,3.7rem);letter-spacing:.07em;color:#e0262b;background:linear-gradient(100deg,#c11f26 0%,#ff5a4f 30%,#c11f26 52%,#ff7a6e 70%,#c11f26 100%) 0 0/200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:brilla 3.2s linear infinite}
+@keyframes brilla{to{background-position:-200% 0}}
+.rotulo .gorro{position:absolute;left:-.2em;top:-.14em;width:.74em;z-index:2;transform:rotate(-26deg);filter:drop-shadow(0 2px 3px rgba(0,0,0,.4))}
+.pwr{position:relative;display:inline-flex;flex-direction:column;align-items:center;gap:8px;border:0;background:none;color:#fff;font-weight:800;font-size:clamp(.78rem,1.5vw,.98rem);letter-spacing:.04em}
+.pwr .bola{width:clamp(44px,6.5vw,62px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ff6a5a,#c92727 70%);box-shadow:0 0 0 0 rgba(255,80,70,.6),0 8px 20px rgba(0,0,0,.5);animation:pulso 1.8s ease-out infinite}
+.pwr svg{width:46%;height:46%}
+@keyframes pulso{70%{box-shadow:0 0 0 22px rgba(255,80,70,0),0 8px 20px rgba(0,0,0,.5)}100%{box-shadow:0 0 0 0 rgba(255,80,70,0),0 8px 20px rgba(0,0,0,.5)}}
+.vid{position:absolute;inset:0;z-index:1;transform-origin:center;background:#05060f}
+.vid.enc{animation:crt .6s ease-out}
+@keyframes crt{0%{transform:scale(1,.004);filter:brightness(5)}55%{transform:scale(1,1);filter:brightness(2.4)}100%{filter:none}}
+.car{position:absolute;inset:0 0 30px 0}
+.trk{display:flex;height:100%;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+.trk::-webkit-scrollbar{display:none}
+.sl{position:relative;flex:0 0 100%;height:100%;scroll-snap-align:center;overflow:hidden}
+.sl .bgi{position:absolute;inset:-8%;width:116%;height:116%;object-fit:cover;filter:blur(18px) brightness(.62) saturate(1.2)}
+.sl .main{position:relative;display:block;width:100%;height:100%;object-fit:contain}
+.fl{position:absolute;top:50%;z-index:4;width:clamp(34px,5vw,44px);aspect-ratio:1;border:0;border-radius:50%;display:grid;place-items:center;transform:translateY(-50%);background:rgba(29,26,60,.72);color:#fff;transition:background .2s,transform .2s}
+.fl:hover{background:var(--navy);transform:translateY(-50%) scale(1.08)}
+.fl svg{width:55%;height:55%}.fl.p{left:8px}.fl.n{right:8px}
+.pts{position:absolute;left:0;right:0;bottom:8px;z-index:4;display:flex;justify-content:center;gap:6px;pointer-events:none}
+.pts i{width:7px;height:7px;border-radius:50%;background:rgba(255,255,255,.45);transition:width .25s,background .25s}
+.pts i.on{width:20px;border-radius:5px;background:#fff}
+.osd{position:absolute;left:clamp(8px,2vw,16px);top:clamp(8px,1.6vw,14px);z-index:6;font:400 clamp(1.3rem,4.4vw,2.5rem)/1 'Bungee',system-ui,sans-serif;color:#7dff9a;text-shadow:0 0 10px rgba(125,255,154,.65),2px 2px 0 rgba(0,0,0,.6);transition:opacity .6s}
+.osd.off2{opacity:0}
+.live{position:absolute;right:clamp(8px,2vw,14px);top:clamp(8px,1.6vw,14px);z-index:6;display:inline-flex;align-items:center;gap:7px;padding:4px 11px;border-radius:99px;background:rgba(29,26,60,.78);font-weight:800;font-size:clamp(.6rem,1.3vw,.78rem);letter-spacing:.08em;text-transform:uppercase}
+.live i{width:8px;height:8px;border-radius:50%;background:#ff4b4b;animation:led 1.2s ease-in-out infinite}
+@keyframes led{50%{opacity:.25}}
+.bug{position:absolute;right:clamp(8px,2vw,14px);bottom:clamp(36px,6vw,44px);z-index:6;font:400 clamp(.7rem,1.7vw,1rem)/1 'Bungee',sans-serif;letter-spacing:.04em;color:#fff;opacity:.85;padding:4px 8px;border-radius:6px;background:linear-gradient(120deg,rgba(93,154,203,.9),rgba(58,54,112,.9))}
+.tick{position:absolute;left:0;right:0;bottom:0;z-index:6;height:30px;display:flex;align-items:center;background:rgba(10,9,28,.94);border-top:2px solid var(--blue-d);overflow:hidden}
+.tick b{flex:none;z-index:2;align-self:stretch;display:grid;place-items:center;padding:0 10px;background:var(--red);font-weight:800;font-size:clamp(.58rem,1.2vw,.72rem);letter-spacing:.06em;text-transform:uppercase}
+.tick .run{position:relative;flex:1;min-width:0;height:100%;overflow:hidden}
+.tick span{position:absolute;top:50%;left:0;padding-left:100%;transform:translate(0,-50%);white-space:nowrap;font-weight:600;font-size:clamp(.68rem,1.4vw,.86rem);animation:corre var(--d,22s) linear infinite}
+@keyframes corre{to{transform:translate(-100%,-50%)}}
+.vid.isad .live,.vid.isad .bug{display:none}
+.noise{position:absolute;inset:0;z-index:8;width:100%;height:100%;image-rendering:pixelated}
+
+/* Anuncios y carta de ajuste */
+.ad{position:absolute;inset:0 0 30px 0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:14px;overflow:hidden}
+.ad .marca{font:400 clamp(1.5rem,6.2vw,3.4rem)/1 'Bungee',sans-serif;text-shadow:0 4px 0 rgba(0,0,0,.35);text-wrap:balance}
+.ad .slogan{font-weight:800;font-size:clamp(.95rem,2.6vw,1.5rem);text-wrap:balance}
+.ad svg{width:clamp(70px,16vw,140px);height:auto;filter:drop-shadow(0 8px 10px rgba(0,0,0,.35))}
+.ad::before{content:"";position:absolute;inset:-30%;z-index:-1;background:conic-gradient(from 0deg,rgba(255,255,255,.14),transparent 12%,rgba(255,255,255,.14) 25%,transparent 37%,rgba(255,255,255,.14) 50%,transparent 62%,rgba(255,255,255,.14) 75%,transparent 87%);animation:gira 24s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.pub{position:absolute;left:50%;top:clamp(8px,1.6vw,14px);z-index:6;transform:translateX(-50%);padding:3px 14px;border-radius:99px;background:#fff;color:var(--navy);font-weight:800;font-size:clamp(.58rem,1.2vw,.74rem);letter-spacing:.18em}
+.cuenta{position:absolute;left:clamp(8px,2vw,14px);bottom:clamp(36px,6vw,44px);z-index:6;width:clamp(30px,5vw,42px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:rgba(29,26,60,.85);border:2px solid #fff;font:400 clamp(.85rem,2vw,1.2rem)/1 'Bungee',sans-serif}
+.carta{position:absolute;inset:0 0 30px 0;display:grid;place-items:center;background:linear-gradient(90deg,#d8d8d8 0 14.28%,#d9cd5a 0 28.57%,#5ec3c9 0 42.85%,#62b873 0 57.14%,#b866b8 0 71.4%,#cc5252 0 85.7%,#4c63c4 0) 0 0/100% 68% no-repeat,linear-gradient(90deg,#4c63c4 0 14.28%,#111 0 28.57%,#b866b8 0 42.85%,#111 0 57.14%,#5ec3c9 0 71.4%,#111 0 85.7%,#d8d8d8 0) 0 68%/100% 10% no-repeat,linear-gradient(90deg,#10294a 0 25%,#f2f2f2 0 50%,#2a1a55 0 75%,#111 0) 0 78%/100% 22% no-repeat;background-color:#111}
+.carta div{padding:10px 18px;border-radius:12px;background:rgba(10,9,28,.88);text-align:center;font-weight:700;font-size:clamp(.72rem,1.7vw,1rem);max-width:80%}
+.carta b{display:block;font:400 clamp(.9rem,2.4vw,1.4rem)/1.2 'Bungee',sans-serif;color:#7dff9a;margin-bottom:3px}
+
+/* Guía de programación */
+.epg{position:absolute;inset:0;z-index:10;display:flex;flex-direction:column;background:rgba(18,16,46,.96);padding:clamp(8px,1.6vw,16px)}
+.epg h3{font:400 clamp(.9rem,2.2vw,1.3rem)/1 'Bungee',sans-serif;color:var(--blue);display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+.epg h3 button{border:0;border-radius:99px;padding:5px 12px;background:var(--blue);color:var(--navy);font:800 .72rem/1 'Open Sans',sans-serif}
+.epg ul{flex:1;min-height:0;overflow-y:auto;display:grid;gap:4px;align-content:start;scrollbar-width:thin}
+.epg li button{width:100%;display:grid;grid-template-columns:2.4em 3.4em minmax(0,1fr) auto;gap:8px;align-items:center;text-align:left;border:0;border-radius:10px;padding:clamp(4px,.8vw,8px) 10px;background:rgba(255,255,255,.06);font-size:clamp(.66rem,1.5vw,.88rem);font-weight:600}
+.epg li button:hover,.epg li button[aria-current="true"]{background:var(--blue-d);color:#fff}
+.epg .n{font-family:'Bungee',sans-serif;color:#7dff9a}.epg .h{color:#bcd0ee}
+.epg .tag{font-size:.62rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:99px;background:rgba(255,255,255,.14)}
+.epg .tag.foto{background:var(--blue);color:var(--navy)}
+
+/* Ficha del programa */
+.ficha{margin-top:clamp(18px,3vw,30px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(12px,2.4vw,22px);align-items:center;padding:clamp(14px,2.4vw,22px);border-radius:22px;border:2px solid var(--navy3);background:linear-gradient(120deg,var(--navy),var(--navy2));position:relative;overflow:hidden;min-height:104px}
+.ficha::after{content:"";position:absolute;right:-50px;top:-60px;width:170px;height:170px;border-radius:50%;background:var(--blue);opacity:.12}
+.ficha .cn{width:clamp(54px,9vw,76px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;font:400 clamp(1.2rem,3.4vw,1.9rem)/1 'Bungee',sans-serif;color:var(--navy);background:var(--blue)}
+.ficha .cuerpo{position:relative;z-index:1;min-width:0}
+.ficha h2{font-weight:800;font-size:clamp(1.15rem,2.8vw,1.7rem);line-height:1.2;text-wrap:balance}
+.ficha .gancho{margin-top:2px;font-weight:700;color:var(--blue)}
+.ficha p.d{margin-top:6px;color:#dbe9f5;font-size:.97rem;line-height:1.55;text-wrap:pretty}
+.chip{display:inline-block;margin-bottom:6px;padding:2px 12px;border-radius:99px;background:var(--sky);color:var(--navy);font-weight:800;font-size:.76rem}
+.ficha.cambia .cuerpo,.ficha.cambia .cn{animation:up .5s var(--ease)}
+
+/* Mando */
+.mando{position:relative;width:clamp(120px,100%,158px);margin:0 auto;padding:16px 14px 18px;border-radius:30px;display:flex;flex-direction:column;align-items:center;gap:12px;background:linear-gradient(160deg,#2a2650,#0f0d24);border:2px solid #3a3670;box-shadow:0 26px 40px -18px rgba(0,0,0,.75),inset 0 2px 0 rgba(255,255,255,.12);transform:rotate(2.5deg)}
+.mando .led{position:absolute;top:8px;left:50%;width:6px;height:6px;margin-left:-3px;border-radius:50%;background:var(--red);opacity:.3}
+.mando.vib{animation:vib .2s linear}
+@keyframes vib{0%,100%{transform:rotate(2.5deg)}25%{transform:rotate(1deg) translateX(-2px)}75%{transform:rotate(4deg) translateX(2px)}}
+.mando.vib .led{opacity:1}
+.m-pwr{width:54px;aspect-ratio:1;border:0;border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 30%,#ff6a5a,#c92727 70%);box-shadow:0 5px 0 #7d1414;transition:transform .12s,box-shadow .12s}
+.m-pwr svg{width:48%;height:48%}
+.m-pwr:active,.m-ch button:active,.m-guia:active{transform:translateY(3px);box-shadow:none}
+.m-ch{display:flex;flex-direction:column;align-items:center;gap:5px;width:100%}
+.m-ch button{width:68px;height:34px;border:0;border-radius:99px;background:var(--blue);color:var(--navy);font:800 .74rem/1 'Open Sans',sans-serif;letter-spacing:.04em;box-shadow:0 4px 0 var(--blue-d);display:flex;align-items:center;justify-content:center;gap:4px}
+.m-ch svg{width:14px;height:14px}
+.m-ch span{font:400 .62rem/1 'Bungee',sans-serif;color:var(--blue);letter-spacing:.08em}
+.m-pad{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;width:100%}
+.m-pad button{aspect-ratio:1.25;background:#403b7a;color:#fff;box-shadow:0 3px 0 #211e48;border-radius:9px;font-size:.84rem}
+.m-pad button[aria-pressed="true"]{background:var(--blue);color:var(--navy)}
+.m-pad button:active{transform:translateY(2px);box-shadow:none}
+.m-guia{width:100%;border:0;border-radius:99px;padding:9px 0;background:var(--sky);color:var(--navy);font:800 .74rem/1 'Open Sans',sans-serif;letter-spacing:.1em;box-shadow:0 4px 0 #b3c8dd}
+
+/* Mesa de Nochebuena */
+.mesa-wrap{position:relative;margin-top:clamp(26px,5vw,50px);isolation:isolate}
+.mesa-wrap::before{content:"";position:absolute;z-index:-1;left:50%;top:-30px;width:90%;height:70%;transform:translateX(-50%);background:radial-gradient(ellipse at 50% 0,color-mix(in srgb,var(--glow) 55%,transparent),transparent 70%);opacity:.5;transition:background .8s}
+.mesa{width:100%;max-width:980px;margin:0 auto;display:block;overflow:visible}
+.flama{transform-box:fill-box;transform-origin:50% 100%;animation:flama 1.3s ease-in-out infinite alternate}
+@keyframes flama{from{transform:scale(1,.9) rotate(-3deg)}to{transform:scale(.9,1.1) rotate(3deg)}}
+.resp{animation:resp 4.2s ease-in-out infinite}
+@keyframes resp{50%{transform:translateY(3px)}}
+.rueda{animation:rueda 5.2s ease-in-out infinite alternate}
+@keyframes rueda{from{transform:translateX(0) rotate(0)}to{transform:translateX(46px) rotate(280deg)}}
+.pie-mesa{margin:14px auto 0;max-width:62ch;text-align:center;color:#dbe9f5}
+.pie-mesa b{color:var(--blue)}
+
+/* Carrusel del salón + mosaico */
+.sec{padding:clamp(40px,7vw,80px) 0 0}
+.sec h2.t{font-weight:800;font-size:clamp(1.6rem,4vw,2.6rem);line-height:1.12;text-wrap:balance}
+.sec h2.t::after{content:"";display:block;width:64px;height:5px;border-radius:5px;background:var(--blue);margin-top:10px}
+.sec .sub{margin-top:10px;color:#dbe9f5;max-width:60ch}
+.mos{margin-top:24px;columns:3 250px;column-gap:14px}
+.mos figure{break-inside:avoid;margin:0 0 14px;border-radius:20px;overflow:hidden;border:2px solid var(--navy3);background:var(--navy2);transition:transform .4s var(--ease),border-color .3s,box-shadow .4s;animation:up .7s var(--ease) backwards;animation-delay:calc(var(--i,0)*50ms)}
+.mos figure:hover{transform:translateY(-5px) rotate(-.6deg);border-color:var(--blue);box-shadow:0 18px 30px -14px rgba(0,0,0,.7)}
+.mos img{display:block;width:100%;height:auto}
+.cierre{margin-top:clamp(40px,7vw,80px);position:relative;overflow:hidden;border-radius:28px;padding:clamp(28px,6vw,64px);text-align:center;background:linear-gradient(120deg,var(--navy2),#2d3f7a);border:2px solid var(--navy3)}
+.cierre::after{content:"";position:absolute;right:-70px;top:-70px;width:260px;height:260px;border-radius:50%;background:var(--blue);opacity:.14}
+.cierre>*{position:relative;z-index:1}
+.cierre h2{font-weight:800;font-size:clamp(1.6rem,4.4vw,2.8rem);line-height:1.12;text-wrap:balance}
+.cierre p{margin:12px auto 0;max-width:56ch;color:#dbe9f5;font-size:1.06rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.tags span{padding:6px 14px;border-radius:99px;background:rgba(147,192,227,.18);border:1.5px solid rgba(147,192,227,.5);font-weight:700;font-size:.9rem;color:var(--sky)}
+.fin{padding:26px 0 34px;text-align:center;color:#9fb4d8;font-size:.86rem}
+
+/* ───────── Adaptación ───────── */
+@media(max-width:900px){
+  .salon{grid-template-columns:minmax(0,1fr)}
+  .dec-izq{display:none}
+  .dec-der{order:2;flex-direction:column}
+  .dec-der>svg{display:none}
+  .mando{width:100%;max-width:none;transform:none;border-radius:22px;padding:14px;display:grid;grid-template-columns:auto 1fr auto;grid-template-areas:"pw ch gu" "pad pad pad";gap:12px 14px;align-items:center}
+  .mando .led{display:none}
+  .m-pwr{grid-area:pw;width:52px}
+  .m-ch{grid-area:ch;flex-direction:row;justify-content:center;gap:10px}
+  .m-ch button{width:auto;min-width:74px;height:42px;padding:0 14px}
+  .m-ch span{display:none}
+  .m-guia{grid-area:gu;width:auto;padding:12px 18px}
+  .m-pad{grid-area:pad;grid-template-columns:repeat(6,1fr)}
+  .m-pad button{aspect-ratio:1.5}
+  .mando.vib{animation:none}
+  .tv-grid{grid-template-columns:minmax(0,1fr)}
+  .tv-lado{flex-direction:row;justify-content:space-between;padding:2px 4px 0}
+  .tv-lado .rejilla,.tv-lado .mandos{display:none}
+  .nums{grid-template-columns:repeat(12,1fr);gap:4px}
+  .nums button{aspect-ratio:1;font-size:.74rem}
+}
+@media(max-width:560px){
+  .screen{aspect-ratio:4/5}
+  .nums{grid-template-columns:repeat(6,1fr)}
+  .nums button{aspect-ratio:1.4}
+  .ficha{grid-template-columns:minmax(0,1fr)}
+  .ficha .cn{width:52px}
+  .epg li button{grid-template-columns:2.2em minmax(0,1fr) auto}
+  .epg .h{display:none}
+}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}.tick span{padding-left:10px;transform:translate(0,-50%);overflow:hidden;text-overflow:ellipsis;max-width:100%}}
+.sl.pol{display:flex;align-items:center;justify-content:center;background:repeating-linear-gradient(135deg,#5a3720 0 14px,#4a2d1a 14px 28px)}
+.sl.pol .bgi{display:none}
+.sl.pol::before{content:"";position:absolute;left:0;right:0;top:22px;height:2px;background:#e8f2fa;opacity:.7;z-index:1}
+.sl.pol .pf{position:relative;z-index:2;max-width:78%;max-height:78%;padding:8px 8px 24px;background:#fff;border-radius:3px;transform:rotate(-1.6deg);box-shadow:0 14px 24px rgba(0,0,0,.5);display:flex}
+.sl.pol .pf::before{content:"";position:absolute;left:50%;top:-18px;width:12px;height:26px;margin-left:-6px;border-radius:3px;background:#d9922c;box-shadow:inset 0 -9px 0 #8a5410}
+.sl.pol .pf img{display:block;max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain}
+.sl.pol .main{position:static;width:auto;height:auto;max-height:100%}
+.sl.ph{display:flex;align-items:center;justify-content:center}
+.sl.ph .pf{position:relative;z-index:2;height:88%;aspect-ratio:9/17;border:6px solid #0b0a1c;border-radius:20px;overflow:hidden;box-shadow:0 14px 24px rgba(0,0,0,.55),0 0 0 2px #3a3670}
+.sl.ph .pf::after{content:"";position:absolute;top:5px;left:50%;width:34px;height:6px;margin-left:-17px;border-radius:6px;background:#0b0a1c;z-index:3}
+.sl.ph .pf img{width:100%;height:100%;object-fit:cover;display:block}
+.sl.ph .tk{position:absolute;right:8px;bottom:30%;z-index:3;display:grid;gap:8px;color:#fff;font-size:1.1rem;text-shadow:0 1px 3px #000}
+.slog{position:absolute;left:0;right:0;bottom:30px;z-index:5;padding:5px 12px;background:linear-gradient(90deg,rgba(43,39,87,.95),rgba(93,154,203,.85));text-align:center;font-weight:800;font-size:clamp(.72rem,1.8vw,1.05rem)}
+.msg{position:absolute;left:50%;bottom:44px;z-index:7;transform:translateX(-50%);max-width:92%;padding:7px 14px;border-radius:12px;background:rgba(10,9,28,.9);font-weight:700;font-size:clamp(.7rem,1.6vw,.95rem);text-align:center}
+.ficha .ph-note{display:none}
+
+.vap{animation:vap 2.2s ease-in-out infinite;animation-delay:var(--d,0s)}
+@keyframes vap{0%{opacity:0;transform:translateY(8px)}40%{opacity:.9}100%{opacity:0;transform:translateY(-16px)}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kick rv"><i></i>Festival de Navidad · 21 de diciembre</p>
+    <h1 class="rv" style="animation-delay:.08s">Nochebuena en el cole: <em>lo que vio la abuela por la tele</em></h1>
+    <p class="lede rv" style="animation-delay:.16s">Una cena de Nochebuena, una abuela, sus nietos… y una tele que no para de dar buenos programas. Enciéndela y cambia de canal con el mando.</p>
+    <a class="flecha rv" style="animation-delay:.24s" href="#salon" aria-label="Ir a la tele"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M6 13l6 6 6-6"/></svg></a>
+  </div>
+</header>
+
+<main id="salon">
+  <div class="wrap">
+    <!-- guirnalda de luces -->
+    <div class="luces" aria-hidden="true"><svg viewBox="0 0 1000 80" preserveAspectRatio="none"><polyline points="0,33.4 15,40.2 30,46.4 45,51.5 61,55.2 76,57.2 91,57.2 106,55.2 121,51.5 136,46.4 152,40.2 167,33.4 182,26.6 197,20.4 212,15.3 227,11.6 242,9.6 258,9.6 273,11.6 288,15.3 303,20.4 318,26.6 333,33.4 348,40.2 364,46.4 379,51.5 394,55.2 409,57.2 424,57.2 439,55.2 455,51.5 470,46.4 485,40.2 500,33.4 515,26.6 530,20.4 545,15.3 561,11.6 576,9.6 591,9.6 606,11.6 621,15.3 636,20.4 652,26.6 667,33.4 682,40.2 697,46.4 712,51.5 727,55.2 742,57.2 758,57.2 773,55.2 788,51.5 803,46.4 818,40.2 833,33.4 848,26.6 864,20.4 879,15.3 894,11.6 909,9.6 924,9.6 939,11.6 955,15.3 970,20.4 985,26.6 1000,33.4" fill="none" stroke="#5a5880" stroke-width="2" vector-effect="non-scaling-stroke"/></svg><span class="bulb" style="left:calc(0.00% - 6px);top:calc(38.0% + 4px);--k:0;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#f2b84b;color:#f2b84b"></span><span class="bulb" style="left:calc(4.76% - 6px);top:calc(61.5% + 4px);--k:1;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ff6a5a;color:#ff6a5a"></span><span class="bulb" style="left:calc(9.52% - 6px);top:calc(67.2% + 4px);--k:2;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#7dff9a;color:#7dff9a"></span><span class="bulb" style="left:calc(14.29% - 6px);top:calc(51.0% + 4px);--k:3;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#93c0e3;color:#93c0e3"></span><span class="bulb" style="left:calc(19.05% - 6px);top:calc(25.0% + 4px);--k:4;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ffd9f0;color:#ffd9f0"></span><span class="bulb" style="left:calc(23.81% - 6px);top:calc(8.8% + 4px);--k:5;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#f2b84b;color:#f2b84b"></span><span class="bulb" style="left:calc(28.57% - 6px);top:calc(14.5% + 4px);--k:0;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ff6a5a;color:#ff6a5a"></span><span class="bulb" style="left:calc(33.33% - 6px);top:calc(38.0% + 4px);--k:1;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#7dff9a;color:#7dff9a"></span><span class="bulb" style="left:calc(38.10% - 6px);top:calc(61.5% + 4px);--k:2;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#93c0e3;color:#93c0e3"></span><span class="bulb" style="left:calc(42.86% - 6px);top:calc(67.2% + 4px);--k:3;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ffd9f0;color:#ffd9f0"></span><span class="bulb" style="left:calc(47.62% - 6px);top:calc(51.0% + 4px);--k:4;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#f2b84b;color:#f2b84b"></span><span class="bulb" style="left:calc(52.38% - 6px);top:calc(25.0% + 4px);--k:5;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ff6a5a;color:#ff6a5a"></span><span class="bulb" style="left:calc(57.14% - 6px);top:calc(8.8% + 4px);--k:0;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#7dff9a;color:#7dff9a"></span><span class="bulb" style="left:calc(61.90% - 6px);top:calc(14.5% + 4px);--k:1;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#93c0e3;color:#93c0e3"></span><span class="bulb" style="left:calc(66.67% - 6px);top:calc(38.0% + 4px);--k:2;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ffd9f0;color:#ffd9f0"></span><span class="bulb" style="left:calc(71.43% - 6px);top:calc(61.5% + 4px);--k:3;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#f2b84b;color:#f2b84b"></span><span class="bulb" style="left:calc(76.19% - 6px);top:calc(67.2% + 4px);--k:4;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ff6a5a;color:#ff6a5a"></span><span class="bulb" style="left:calc(80.95% - 6px);top:calc(51.0% + 4px);--k:5;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#7dff9a;color:#7dff9a"></span><span class="bulb" style="left:calc(85.71% - 6px);top:calc(25.0% + 4px);--k:0;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#93c0e3;color:#93c0e3"></span><span class="bulb" style="left:calc(90.48% - 6px);top:calc(8.8% + 4px);--k:1;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ffd9f0;color:#ffd9f0"></span><span class="bulb" style="left:calc(95.24% - 6px);top:calc(14.5% + 4px);--k:2;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#f2b84b;color:#f2b84b"></span><span class="bulb" style="left:calc(100.00% - 6px);top:calc(38.0% + 4px);--k:3;width:12px;height:17px;position:absolute;border-radius:50% 50% 45% 45%/60% 60% 40% 40%;background:#ff6a5a;color:#ff6a5a"></span></div>
+
+    <div class="salon">
+      <div class="dec-izq" aria-hidden="true">
+        <svg viewBox="0 0 200 270" role="img" aria-label="Árbol de Navidad con luces"><g>
+<rect x="88" y="236" width="24" height="26" rx="3" fill="#7b4a26"/>
+<path d="M100 14l56 70h-30l44 62h-40l54 78H16l54-78H30l44-62H44z" fill="#1f7a46"/>
+<path d="M100 14l56 70h-30l44 62h-40l54 78H100z" fill="#176a3a" opacity=".5"/>
+<polygon points="100,2 106,18 123,18 109,28 114,44 100,34 86,44 91,28 77,18 94,18" fill="#f2b84b"/>
+<g class="bulb" style="--k:0;color:#ff6a5a"><circle cx="82" cy="70" r="6" fill="#ff6a5a"/></g>
+<g class="bulb" style="--k:1;color:#f2b84b"><circle cx="118" cy="96" r="6" fill="#f2b84b"/></g>
+<g class="bulb" style="--k:2;color:#93c0e3"><circle cx="66" cy="126" r="6" fill="#93c0e3"/></g>
+<g class="bulb" style="--k:3;color:#ff6a5a"><circle cx="132" cy="150" r="6" fill="#ff6a5a"/></g>
+<g class="bulb" style="--k:4;color:#f2b84b"><circle cx="54" cy="196" r="6" fill="#f2b84b"/></g>
+<g class="bulb" style="--k:5;color:#7dff9a"><circle cx="100" cy="176" r="6" fill="#7dff9a"/></g>
+<g class="bulb" style="--k:2;color:#ffd9f0"><circle cx="148" cy="214" r="6" fill="#ffd9f0"/></g>
+<g class="bulb" style="--k:1;color:#93c0e3"><circle cx="92" cy="116" r="5" fill="#93c0e3"/></g>
+<g class="bulb" style="--k:4;color:#ff6a5a"><circle cx="100" cy="228" r="6" fill="#ff6a5a"/></g>
+</g><g><rect x="22" y="244" width="40" height="30" rx="3" fill="#d93a3a"/><rect x="39" y="244" width="6" height="30" fill="#f2b84b"/><rect x="150" y="250" width="34" height="24" rx="3" fill="#93c0e3"/><rect x="164" y="250" width="6" height="24" fill="#fff"/></g></svg>
+        <svg viewBox="0 0 220 110" role="img" aria-label="Un gato dormido en un cojín" style="max-width:190px"><ellipse cx="110" cy="96" rx="96" ry="12" fill="#2b2757"/><rect x="26" y="66" width="168" height="34" rx="17" fill="#d93a3a"/><g class="resp"><path d="M44 70c0-32 32-44 66-44s66 12 66 44z" fill="#e9a35c"/><path d="M78 28l-8-18 20 8zM132 28l8-18-20 8z" fill="#e9a35c"/><path d="M60 54c20 8 80 8 110 0" stroke="#b87a34" stroke-width="5" fill="none" stroke-linecap="round"/><path d="M92 50q6 5 12 0M124 50q6 5 12 0" stroke="#3a2a14" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M176 66c24-2 32-24 14-34" stroke="#e9a35c" stroke-width="9" fill="none" stroke-linecap="round"/></g><text x="168" y="22" font-family="Bungee,sans-serif" font-size="16" fill="#93c0e3" class="bulb" style="--k:2">z</text><text x="186" y="12" font-family="Bungee,sans-serif" font-size="11" fill="#93c0e3" class="bulb" style="--k:3">z</text></svg>
+      </div>
+
+      <div class="tvwrap">
+        <div class="tv">
+          <div class="tv-grid">
+            <div class="cristal">
+              <div class="screen" id="screen" aria-live="polite">
+                <div class="vid" id="vid" hidden>
+                  <div class="car" id="car"></div>
+                  <div class="osd" id="osd" aria-hidden="true">01</div>
+                  <div class="live" aria-hidden="true"><i></i>En directo · 21 dic</div>
+                  <div class="bug" aria-hidden="true">CEIP TV</div>
+                  <div class="tick" aria-hidden="true"><b>Última hora</b><div class="run"><span id="tk"></span></div></div>
+                </div>
+                <canvas class="noise" id="noise" width="160" height="107" hidden aria-hidden="true"></canvas>
+                <div class="epg" id="epg" hidden role="dialog" aria-label="Guía de programación"></div>
+                <div class="off" id="off">
+                  <div class="rotulo" aria-hidden="true"><span class="espw"><svg class="gorro" viewBox="0 0 60 50"><path d="M6 44C8 20 22 6 46 8c-6 6-4 14-2 22 2 6 4 10 10 14z" fill="#e0262b"/><path d="M4 40c10 6 40 6 52 0l2 8c-14 6-42 6-56 0z" fill="#fff"/><circle cx="48" cy="9" r="6" fill="#fff"/></svg><span class="esp">especial</span></span><span class="nav">NAVIDAD</span></div>
+                  <button class="pwr" id="pwr" type="button" aria-label="Encender la tele">
+                    <span class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 3v9M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></span>
+                    Encender la tele
+                  </button>
+                </div>
+              </div>
+            </div>
+            <div class="tv-lado" aria-label="Canales">
+              <div class="mandos" aria-hidden="true"><span class="knob" id="k1"></span><span class="knob" id="k2"></span></div>
+              <div class="rejilla" aria-hidden="true"></div>
+              <div class="nums" id="nums"></div>
+            </div>
+          </div>
+        </div>
+        <div class="mueble" aria-hidden="true"></div>
+
+        <section class="ficha" id="ficha" aria-live="polite" aria-label="Programa que estás viendo">
+          <div class="cn" id="f-n">—</div>
+          <div class="cuerpo">
+            <span class="chip" id="f-curso" hidden></span>
+            <h2 id="f-t">Enciende la tele</h2>
+            <p class="gancho" id="f-g">Pulsa el botón rojo o el del mando.</p>
+            <p class="d" id="f-d">La cena de Nochebuena ya está en la mesa. Falta lo mejor: ¿qué echan esta noche?</p>
+          </div>
+        </section>
+      </div>
+
+      <div class="dec-der">
+        <div class="mando" id="mando" role="group" aria-label="Mando a distancia">
+          <i class="led" aria-hidden="true"></i>
+          <button class="m-pwr" type="button" data-a="pwr" aria-label="Encender o apagar la tele"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M12 3v9M6.3 6.8a8 8 0 1 0 11.4 0"/></svg></button>
+          <div class="m-ch">
+            <button type="button" data-a="up" aria-label="Canal siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 15l6-6 6 6"/></svg>CH</button>
+            <span aria-hidden="true">CANAL</span>
+            <button type="button" data-a="dn" aria-label="Canal anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>CH</button>
+          </div>
+          <div class="m-pad" id="pad"></div>
+          <button class="m-guia" type="button" data-a="guia" aria-label="Abrir la guía de programación">GUÍA</button>
+        </div>
+        <svg viewBox="0 0 200 150" role="img" aria-label="Belén de Navidad" style="max-width:190px"><polygon points="20,60 100,10 180,60" fill="#7b4a26"/><rect x="34" y="60" width="132" height="76" fill="#b07a45"/><rect x="34" y="60" width="132" height="76" fill="none" stroke="#7b4a26" stroke-width="4"/><path d="M60 136v-40a40 40 0 0 1 80 0v40z" fill="#2b2757"/><polygon points="100,2 103,12 114,12 105,18 109,28 100,22 91,28 95,18 86,12 97,12" fill="#f2b84b" class="bulb" style="--k:1;color:#f2b84b"/><ellipse cx="100" cy="120" rx="22" ry="8" fill="#f2b84b"/><circle cx="76" cy="104" r="8" fill="#f1c7a0"/><path d="M66 134c0-18 20-24 20-24s10 4 10 24z" fill="#5d9acb"/><circle cx="126" cy="104" r="8" fill="#f1c7a0"/><path d="M116 134c0-18 20-24 20-24s10 4 10 24z" fill="#e8f2fa"/><rect x="20" y="136" width="160" height="10" rx="3" fill="#5a3720"/></svg>
+        <svg class="maleta" viewBox="0 0 160 150" role="img" aria-label="La maleta marrón del nieto que llega por Navidad"><path d="M56 34v-10a10 10 0 0 1 10-10h28a10 10 0 0 1 10 10v10" fill="none" stroke="#5a3720" stroke-width="8"/><rect x="12" y="34" width="136" height="96" rx="14" fill="#9a5f2f"/><rect x="12" y="34" width="136" height="96" rx="14" fill="none" stroke="#5a3720" stroke-width="5"/><rect x="12" y="76" width="136" height="6" fill="#5a3720"/><rect x="66" y="70" width="28" height="18" rx="3" fill="#f2b84b" stroke="#8a5410" stroke-width="2"/><rect x="26" y="34" width="9" height="96" fill="#5a3720" opacity=".55"/><rect x="125" y="34" width="9" height="96" fill="#5a3720" opacity=".55"/><circle cx="48" cy="102" r="10" fill="#93c0e3"/><path d="M43 102h10M48 97v10" stroke="#1d1a3c" stroke-width="2"/><rect x="100" y="94" width="26" height="18" rx="3" fill="#ff6a5a" transform="rotate(-8 113 103)"/><rect x="28" y="130" width="12" height="10" rx="3" fill="#2a1a0c"/><rect x="120" y="130" width="12" height="10" rx="3" fill="#2a1a0c"/></svg>
+      </div>
+    </div>
+
+    <!-- mesa -->
+    <div class="mesa-wrap">
+      <svg class="mesa" viewBox="0 0 980 380" role="img" aria-label="Mesa camilla redonda de Nochebuena con la abuela, dos nietas y un nieto, turrón, polvorones, mantecados, mandarinas y velas">
+<ellipse cx="490" cy="360" rx="400" ry="14" fill="#000" opacity=".3"/>
+<g><g transform="translate(215 0)"><path d="M-33 98c-6 34-8 60-2 76h70c6-16 4-42-2-76z" fill="#4a2d18"/><path d="M-44 210c0-46 20-72 44-72s44 26 44 72z" fill="#5d9acb"/><circle cx="0" cy="104" r="30" fill="#f1c7a0"/><path d="M-31 100c-2-28 14-40 31-40s33 12 31 40c-8-14-20-20-31-20s-23 6-31 20z" fill="#4a2d18"/><path d="M-20 78l-10-26m10 14l-12-4m34 14l10-26m-10 14l12-4" stroke="#7b4a26" stroke-width="5" stroke-linecap="round" fill="none"/></g><g transform="translate(430 0)"><path d="M-58 214c0-56 26-84 58-84s58 28 58 84z" fill="#f4a6c2"/><path d="M-34 214l6-60h56l6 60z" fill="#d93a3a"/><path d="M-30 168h60" stroke="#f2b84b" stroke-width="3" stroke-dasharray="3 6"/><circle cx="0" cy="102" r="34" fill="#f1c7a0"/><circle cx="0" cy="52" r="17" fill="#c9c9d2"/><path d="M-35 100c-4-34 16-48 35-48s39 14 35 48c-6-18-18-26-35-26s-29 8-35 26z" fill="#d6d6de"/><g fill="none" stroke="#111" stroke-width="5"><circle cx="-14" cy="104" r="13"/><circle cx="14" cy="104" r="13"/><path d="M-1 102h2"/></g><path d="M-12 124q12 10 24 0" stroke="#a3452e" stroke-width="4" fill="none" stroke-linecap="round"/><path d="M-27 106l-8-4M27 106l8-4" stroke="#111" stroke-width="4"/></g><g transform="translate(645 0)"><path d="M-33 98c-6 34-8 60-2 76h70c6-16 4-42-2-76z" fill="#2b1c12"/><path d="M-44 210c0-46 20-72 44-72s44 26 44 72z" fill="#5d9acb"/><circle cx="0" cy="104" r="30" fill="#f1c7a0"/><path d="M-31 100c-2-28 14-40 31-40s33 12 31 40c-8-14-20-20-31-20s-23 6-31 20z" fill="#2b1c12"/><path d="M0 74l-14 4 10-4-12-6 16 0-10-8 14 4-4-10 8 8 4-10 0 12 10-6-6 10 12 0-12 6 10 4z" fill="#1f7a46" transform="translate(0 -6) scale(.9)"/><circle cx="0" cy="58" r="4" fill="#f2b84b"/></g>
+<g transform="translate(800 0)"><path d="M-44 214c0-50 20-78 44-78s44 28 44 78z" fill="#8a5a34"/><circle cx="0" cy="104" r="29" fill="#f1c7a0"/><path d="M-29 100c-2-26 12-36 29-36s31 10 29 36c-8-12-19-16-29-16s-21 4-29 16z" fill="#3a2514"/><rect x="-6" y="132" width="12" height="80" fill="#d93a3a" opacity=".85"/></g></g>
+<g transform="translate(72 0)"><rect x="-22" y="300" width="14" height="52" fill="#262445"/><rect x="8" y="300" width="14" height="52" fill="#262445"/><ellipse cx="-14" cy="354" rx="14" ry="6" fill="#f4a6c2"/><ellipse cx="16" cy="354" rx="14" ry="6" fill="#f4a6c2"/><path d="M-40 304c0-72 14-152 40-152s40 80 40 152z" fill="#f2b84b"/><path d="M-30 304l8-90h44l8 90z" fill="#d93a3a"/><path d="M-32 166l8 48M32 166l-8 48" stroke="#f1c7a0" stroke-width="13" stroke-linecap="round"/><circle cx="0" cy="86" r="28" fill="#f1c7a0"/><path d="M-30 84c-4-30 12-44 30-44s34 14 30 44c-6-10-14-18-30-18s-24 8-30 18z" fill="#e8c25a"/><path d="M-28 90c-3 6-2 14 0 18M28 90c3 6 2 14 0 18" stroke="#e8c25a" stroke-width="7" stroke-linecap="round" fill="none"/><path d="M-36 214h72c0 26-14 38-36 38s-36-12-36-38z" fill="#fff"/><path d="M-36 214h72v8h-72z" fill="#d93a3a"/><ellipse cx="0" cy="214" rx="36" ry="7" fill="#e8f2fa"/><ellipse cx="0" cy="212" rx="30" ry="5" fill="#f2b84b"/><g fill="none" stroke="#e8f2fa" stroke-width="4" stroke-linecap="round" opacity=".8"><path class="vap" d="M-12 200c-8-10 8-14 0-24" style="--d:0s"/><path class="vap" d="M0 202c-8-12 8-16 0-28" style="--d:.5s"/><path class="vap" d="M12 200c-8-10 8-14 0-24" style="--d:1s"/></g></g>
+<!-- manta sobre las rodillas -->
+<path d="M120 236c60-18 120-8 170 4l-10 40c-60-4-120 0-170 20z" fill="#5d9acb" opacity=".95"/>
+<!-- mesa camilla: falda redonda hasta el suelo -->
+<path d="M150 232h680l30 120c0 12-120 20-370 20S120 364 120 352z" fill="#f6f2ea"/>
+<path d="M120 352c0 12 120 20 370 20s370-8 370-20l-12-12c0 10-120 18-358 18S132 350 132 340z" fill="#d93a3a"/>
+<g fill="#d93a3a" opacity=".92"><path d="M230 244l20 0 -12 112z"/><path d="M370 246l20 0-6 120z"/><path d="M590 246l20 0 6 120z"/><path d="M730 244l20 0 12 112z"/></g>
+<ellipse cx="490" cy="232" rx="340" ry="38" fill="#fff"/>
+<ellipse cx="490" cy="232" rx="340" ry="38" fill="none" stroke="#d93a3a" stroke-width="8" stroke-dasharray="2 14" stroke-linecap="round"/>
+<ellipse cx="490" cy="232" rx="250" ry="26" fill="none" stroke="#e8f2fa" stroke-width="3"/>
+<!-- platos y copas -->
+<ellipse cx="320" cy="238" rx="46" ry="9" fill="#e8f2fa"/><ellipse cx="320" cy="236" rx="26" ry="5" fill="#fff"/>
+<ellipse cx="660" cy="238" rx="46" ry="9" fill="#e8f2fa"/><ellipse cx="660" cy="236" rx="26" ry="5" fill="#fff"/>
+<g fill="none" stroke="#bcd0ee" stroke-width="3"><path d="M376 232l-8-26h26l-8 26zM376 232v12M369 244h14"/><path d="M590 232l-8-26h26l-8 26zM590 232v12M583 244h14"/></g>
+<!-- centro -->
+<g transform="translate(490 6)"><ellipse cx="0" cy="226" rx="44" ry="9" fill="#8a5410"/><path d="M-34 222c0-24 12-38 34-38s34 14 34 38z" fill="#1f7a46"/><circle cx="-13" cy="204" r="6" fill="#d93a3a"/><circle cx="12" cy="200" r="6" fill="#d93a3a"/><circle cx="0" cy="214" r="7" fill="#f2b84b"/>
+<g transform="translate(-66 0)"><rect x="-6" y="176" width="12" height="48" rx="3" fill="#fff6e0"/><g class="flama"><path d="M0 150c8 10 9 18 0 24-9-6-8-14 0-24z" fill="#ffb13b"/><path d="M0 160c4 5 4 9 0 12-4-3-4-7 0-12z" fill="#fff2a0"/></g></g>
+<g transform="translate(66 0)"><rect x="-6" y="176" width="12" height="48" rx="3" fill="#fff6e0"/><g class="flama" style="animation-delay:.4s"><path d="M0 150c8 10 9 18 0 24-9-6-8-14 0-24z" fill="#ffb13b"/><path d="M0 160c4 5 4 9 0 12-4-3-4-7 0-12z" fill="#fff2a0"/></g></g></g>
+<!-- bandejas -->
+<g transform="translate(215 6)"><rect x="-42" y="224" width="84" height="12" rx="5" fill="#c9801c"/><rect x="-34" y="214" width="28" height="11" fill="#e9c98a"/><rect x="-2" y="214" width="28" height="11" fill="#f6e4b8"/><rect x="-22" y="203" width="28" height="11" fill="#f6e4b8"/></g>
+<g transform="translate(760 6)"><rect x="-46" y="224" width="92" height="12" rx="5" fill="#c9801c"/><g fill="#fff"><circle cx="-28" cy="218" r="8"/><circle cx="-10" cy="218" r="8"/><circle cx="8" cy="218" r="8"/><circle cx="-19" cy="206" r="8"/><circle cx="0" cy="206" r="8"/></g><g fill="#f5d9a8"><circle cx="26" cy="218" r="8"/><circle cx="18" cy="206" r="8"/></g></g>
+<g transform="translate(560 6)"><circle cx="0" cy="228" r="10" fill="#ff9a2e"/><circle cx="20" cy="231" r="10" fill="#ff9a2e"/><path d="M-2 218q6-6 10 0" stroke="#1f7a46" stroke-width="4" fill="none"/></g>
+<g transform="translate(150 6) rotate(-6 0 226)"><rect x="-28" y="214" width="56" height="26" rx="3" fill="#fff"/><rect x="-28" y="214" width="56" height="7" fill="#d93a3a"/><text x="0" y="235" text-anchor="middle" font-family="Bungee,sans-serif" font-size="9" fill="#262445">00000</text></g>
+<g><ellipse cx="420" cy="366" rx="22" ry="7" fill="#f4a6c2"/><ellipse cx="470" cy="368" rx="22" ry="7" fill="#f4a6c2"/></g>
+</svg>
+      <p class="pie-mesa">En la mesa, el turrón, los polvorones y los mantecados. En la tele, <b>doce canales</b>. Y esta noche, nadie se levanta antes del brindis.</p>
+    </div>
+
+    <section class="sec" aria-labelledby="h-salon">
+      <h2 class="t" id="h-salon">En el salón de la abuela</h2>
+      <p class="sub">Mientras la tele no para, la cena sigue: abuela, nietas y el belén de la casa.</p>
+      <div class="screen" id="salonCar" style="margin-top:24px;border-radius:22px;border:2px solid var(--navy3)"></div>
+    </section>
+
+    <section class="sec" aria-labelledby="h-mos">
+      <h2 class="t" id="h-mos">Así lo vivimos</h2>
+      <p class="sub">Una noche de Nochebuena que duró una mañana de cole.</p>
+      <div class="mos" id="mos"></div>
+    </section>
+
+    <section class="cierre" aria-labelledby="h-gracias">
+      <h2 id="h-gracias">Gracias por cenar con nosotros 🎄</h2>
+      <p>Gracias a las familias, al profesorado y al alumnado por hacer posible esta emisión especial. Que la tele de vuestra Nochebuena esté siempre encendida de buena compañía. ¡Felices fiestas!</p>
+      <div class="tags" aria-label="Etiquetas"><span>#NavidadEnElCole</span><span>#NochebuenaEnLaTele</span><span>#FestivalDeNavidad</span><span>#CEIPNuestraSeñoraDeLaAsunción</span></div>
+    </section>
+    <p class="fin">CEIP Nuestra Señora de la Asunción · Arboleas (Almería)</p>
+  </div>
+</main>
+<script>
+(function(){
+'use strict';
+var CH=[{"t": "Nuestra Navidad en la tele autonómica", "g": "Los informativos de Nochebuena, versión cole", "d": "La actuación de la «tele de casa», con jerséis, bufandas y mucho ambiente navideño.", "c": "", "m": "car", "p": [{"f": "especial-bufandas", "a": "Escenario con la tele de «Especial Navidad» y alumnado con jerséis y gorros de invierno sujetando vasos"}, {"f": "especial-silla", "a": "Escenario con la tele de «Especial Navidad»: una alumna con jersey rojo junto a una silla"}], "k": ["Última hora: el turrón blando también merece titulares", "La abuela sube el volumen, la familia la baja: empate técnico", "Prevén «mucho cuñao» en el salón para las 22:00"], "bl": "2.6s", "gl": "#f2b84b", "h": "21:00"}, {"t": "Discurso del Rey (parodia)", "g": "Mensaje de Nochebuena, versión escolar", "d": "Un discurso de Nochebuena en clave de humor, con la abuela como presentadora.", "c": "", "m": "car", "p": [{"f": "rey-ancha", "a": "Alumno sentado con micrófono ante la tele de «Especial Navidad» y el belén"}, {"f": "rey-silla", "a": "Alumno con traje sentado en una silla en el escenario, con el belén al fondo"}, {"f": "rey-micro", "a": "La abuela del salón ofrece un micrófono al alumno sentado"}, {"f": "rey-primer", "a": "Primer plano de un alumno con traje y micrófono, con el rostro difuminado"}], "k": ["Se espera que nadie cambie de canal en los próximos diez minutos", "Alerta: los nietos fingen escuchar con mucha atención", "La abuela asegura que «lo ha dicho muy bien»"], "bl": "3.4s", "gl": "#93c0e3", "h": "21:15"}, {"t": "Villancicos tradicionales", "g": "Cantados por Infantil", "d": "Los villancicos de toda la vida, cantados por Infantil con panderetas y espumillón.", "c": "", "m": "pol", "p": [{"f": "infantil", "a": "Infantil sobre el escenario con tops rojos, cuernos de reno y panderetas en el suelo"}], "k": ["Última hora: panderetas aseguradas, pero no los gorritos", "Las abuelas lo confirman: «se les oye de maravilla»", "Récord de pompones brillantes por metro cuadrado"], "bl": "1.4s", "gl": "#ff6a5a", "h": "21:30"}, {"t": "El almendro", "g": "Un clásico navideño en directo", "d": "La actuación de «El almendro», un clásico de la Navidad.", "c": "", "m": "card", "ad": {"n": "EL ALMENDRO", "s": "Un clásico de la Navidad, en directo", "bg": "linear-gradient(130deg,#2b2757,#5a4a9a)", "ic": "almendro"}, "p": [], "k": ["Última hora: el almendro florece justo a tiempo para Nochebuena", "La abuela tararea desde el sofá y nadie la corrige"], "bl": "2.2s", "gl": "#ffd9f0", "h": "21:45"}, {"t": "Estopa", "g": "Un concierto de los que se cantan en familia", "d": "La actuación dedicada a Estopa, con panderetas, gorros navideños y mucho ritmo.", "c": "", "m": "car", "p": [{"f": "panderetas1", "a": "Alumnado con camisas blancas, gorros navideños y panderetas ante la tele de «Especial Navidad»"}, {"f": "panderetas2", "a": "El mismo grupo con panderetas desde otro ángulo"}], "k": ["Última hora: la abuela ya se sabe el estribillo", "Ensayo general: las panderetas, bien afinadas"], "bl": "1.0s", "gl": "#7dff9a", "h": "22:00"}, {"t": "Anuncio de las muñecas de Famosa", "g": "Publicidad con mucho glamour", "d": "La parodia escolar del anuncio de las muñecas de Famosa.", "c": "", "m": "ad", "ad": {"n": "LAS MUÑECAS<br>DE FAMOSA", "s": "¡Tan reales que casi firman autógrafos!", "bg": "linear-gradient(130deg,#c2417d,#6a2c91)", "ic": "doll"}, "k": ["Publicidad: las muñecas no incluyen alfombra roja", "Ya a la venta en tu salón favorito (no es verdad)"], "bl": "1.6s", "gl": "#ff6aa8", "h": "22:10"}, {"t": "Zambombá", "g": "La fiesta de la panderetas y la alegría", "d": "La zambombá, con mucha fiesta.", "c": "", "m": "card", "ad": {"n": "ZAMBOMBÁ", "s": "La fiesta de la Navidad, en directo", "bg": "linear-gradient(130deg,#5a2a2a,#c9801c)", "ic": "zambomba"}, "p": [], "k": ["Última hora: la zambomba suena y el vecino se asoma", "Se recomienda tener a mano las panderetas… y el turrón"], "bl": "1.2s", "gl": "#f2b84b", "h": "22:20"}, {"t": "We wish you a merry Christmas", "g": "Actuación internacional del alumnado británico", "d": "El coro del alumnado británico del centro canta «We wish you a merry Christmas».", "c": "", "m": "car", "p": [{"f": "coro", "a": "El coro del alumnado británico, con fajines rojos y pompones de espumillón, cantando con partituras"}], "k": ["Directo desde Reino Unido: el té se enfría, el villancico no", "Última hora: se canta en inglés y se aplaude en español"], "bl": "2.0s", "gl": "#93c0e3", "h": "22:35"}, {"t": "Anuncio de la Lotería de Navidad", "g": "Que te toque la ilusión", "d": "La parodia escolar del anuncio de la Lotería de Navidad.", "c": "", "m": "ad", "ad": {"n": "LOTERÍA<br>DE NAVIDAD", "s": "Este año, que nos toque la ilusión", "bg": "linear-gradient(130deg,#1f7a46,#0f4f2c)", "ic": "ticket"}, "k": ["Publicidad: el gordo es el abuelo, que ya cenó dos veces", "Todos los décimos premiados con un abrazo"], "bl": "1.8s", "gl": "#7dff9a", "h": "22:45"}, {"t": "Baile de TikTok durante la cena", "g": "Se graba, se baila, se cena", "d": "La grabación de un baile de TikTok durante la cena de Nochebuena.", "c": "", "m": "phone", "p": [{"f": "baile1", "a": "Alumnado con jerséis navideños bailando ante la tele del escenario"}, {"f": "baile2", "a": "La abuela baila entre el alumnado con jerséis navideños"}, {"f": "baile-video", "a": "Fotograma del baile con un móvil de atrezo en un atril"}], "k": ["Última hora: la abuela también quiere salir en el vídeo", "Se busca trípode: se ofrece recompensa en polvorones"], "bl": "0.9s", "gl": "#ff6a5a", "h": "23:00"}, {"t": "Anuncio de Freixenet", "g": "Brindemos por todo", "d": "La parodia escolar del anuncio de Freixenet, con brindis y burbujas.", "c": "", "m": "ad", "ad": {"n": "FREIXENET", "s": "¡Brinda con nosotros!", "bg": "linear-gradient(130deg,#2b2757,#7b5a1c)", "ic": "cava"}, "p": [{"f": "brindis", "a": "Brindis en el escenario: niñas con trajes dorados de espumillón y copas en alto"}, {"f": "brindis-video", "a": "Fotograma del brindis con trajes dorados de espumillón"}], "k": ["Publicidad: brindar sin burbujas no vale", "Se ruega no agitar la botella… ni al abuelo"], "bl": "1.1s", "gl": "#f2b84b", "h": "23:10"}, {"t": "Cierre y despedida", "g": "Hasta el año que viene", "d": "La cena termina, la tele se apaga y la familia se despide.", "c": "", "m": "car", "p": [{"f": "cena-mesa", "a": "La abuela con delantal rojo y sus dos nietas, con cuernos de reno y diadema de árbol, en la mesa de Nochebuena"}, {"f": "cena-tres", "a": "La mesa de Nochebuena en el escenario, con mantel navideño y copas"}, {"f": "cena-escenario", "a": "El escenario con cortina magenta y la mesa de la cena al fondo"}], "k": ["Última hora: el turrón se acabó, la ilusión no", "Gracias por vernos: la abuela ya apaga la tele"], "bl": "3s", "gl": "#93c0e3", "h": "23:30"}],SZ={"cena-escenario": [807, 1600], "cena-mesa": [1204, 1600], "especial-bufandas": [1600, 1199], "especial-silla": [1204, 1600], "rey-silla": [1204, 1600], "rey-micro": [1204, 1600], "rey-primer": [1204, 1600], "rey-ancha": [1204, 1600], "cena-tres": [1204, 1600], "infantil": [1600, 1199], "belen": [1204, 1600], "panderetas1": [1600, 1198], "panderetas2": [1600, 1198], "baile1": [1600, 1198], "baile2": [1600, 1198], "brindis": [1600, 1198], "coro": [1320, 718], "brindis-video": [911, 805], "baile-video": [926, 980]},ALL=["cena-mesa", "rey-ancha", "infantil", "panderetas1", "belen", "baile1", "brindis", "especial-bufandas", "coro", "cena-tres", "baile2", "panderetas2", "rey-silla", "brindis-video", "cena-escenario", "especial-silla", "baile-video", "rey-micro"],SAL=["cena-mesa", "cena-tres", "cena-escenario", "belen"],PH={"especial-bufandas": "Escenario con la tele de «Especial Navidad» y alumnado con jerséis y gorros de invierno sujetando vasos", "especial-silla": "Escenario con la tele de «Especial Navidad»: una alumna con jersey rojo junto a una silla", "rey-silla": "Alumno con traje sentado en una silla en el escenario, con el belén al fondo", "rey-micro": "La abuela del salón ofrece un micrófono al alumno sentado", "rey-primer": "Primer plano de un alumno con traje y micrófono, con el rostro difuminado", "rey-ancha": "Alumno sentado con micrófono ante la tele de «Especial Navidad» y el belén", "infantil": "Infantil sobre el escenario con tops rojos, cuernos de reno y panderetas en el suelo", "coro": "El coro del alumnado británico, con fajines rojos y pompones de espumillón, cantando con partituras", "panderetas1": "Alumnado con camisas blancas, gorros navideños y panderetas ante la tele de «Especial Navidad»", "panderetas2": "El mismo grupo con panderetas desde otro ángulo", "baile1": "Alumnado con jerséis navideños bailando ante la tele del escenario", "baile2": "La abuela baila entre el alumnado con jerséis navideños", "baile-video": "Fotograma del baile con un móvil de atrezo en un atril", "brindis": "Brindis en el escenario: niñas con trajes dorados de espumillón y copas en alto", "brindis-video": "Fotograma del brindis con trajes dorados de espumillón", "cena-mesa": "La abuela con delantal rojo y sus dos nietas, con cuernos de reno y diadema de árbol, en la mesa de Nochebuena", "cena-tres": "La mesa de Nochebuena en el escenario, con mantel navideño y copas", "cena-escenario": "El escenario con cortina magenta y la mesa de la cena al fondo", "belen": "Belén viviente: María, José y el Niño sobre un pesebre de espumillón dorado"};
+var RM=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+var $=function(i){return document.getElementById(i)};
+var screen=$('screen'),vid=$('vid'),off=$('off'),carBox=$('car'),osd=$('osd'),tk=$('tk'),epg=$('epg'),noise=$('noise'),mando=$('mando');
+var on=false,cur=0,osdT,cdT,buf='',bufT;
+var root=document.documentElement;
+/* botones numéricos */
+['nums','pad'].forEach(function(id){var box=$(id);for(var i=1;i<=12;i++){var b=document.createElement('button');b.type='button';b.textContent=i;b.setAttribute('aria-label','Canal '+i);b.dataset.n=i;b.setAttribute('aria-pressed','false');box.appendChild(b)}});
+document.querySelectorAll('[data-n]').forEach(function(b){b.addEventListener('click',function(){vibra();go(+b.dataset.n-1)})});
+function vibra(){mando.classList.remove('vib');void mando.offsetWidth;mando.classList.add('vib');if(navigator.vibrate&&!RM){try{navigator.vibrate(12)}catch(e){}}}
+function pad2(n){return n<10?'0'+n:''+n}
+/* carruseles */
+function mkCar(items,mode,lazy0){
+  var wrap=document.createElement('div');wrap.className='car';
+  var trk=document.createElement('div');trk.className='trk';trk.tabIndex=0;trk.setAttribute('role','group');trk.setAttribute('aria-roledescription','carrusel');trk.setAttribute('aria-label','Fotos de la actuación');
+  items.forEach(function(it,i){
+    var s=document.createElement('div');s.className='sl'+(mode==='pol'?' pol':mode==='phone'?' ph':'');s.setAttribute('role','group');s.setAttribute('aria-label','Foto '+(i+1)+' de '+items.length);
+    var z=SZ[it.f];var lz=(i>0||lazy0)?'lazy':'eager';
+    var mk=function(c,alt){var im=document.createElement('img');im.src='img/'+it.f+'.jpg';im.alt=alt;im.width=z[0];im.height=z[1];im.loading=lz;im.decoding='async';if(c)im.className=c;if(!alt)im.setAttribute('aria-hidden','true');return im};
+    if(mode==='pol'||mode==='phone'){
+      var bg=mk('bgi','');if(mode==='phone')s.appendChild(bg);
+      var pf=document.createElement('div');pf.className='pf';pf.appendChild(mk('main',it.a));s.appendChild(pf);
+      if(mode==='phone'){var t=document.createElement('div');t.className='tk';t.setAttribute('aria-hidden','true');t.innerHTML='<span>♥</span><span>✦</span><span>♪</span>';s.appendChild(t)}
+    }else{s.appendChild(mk('bgi',''));s.appendChild(mk('main',it.a))}
+    trk.appendChild(s)});
+  wrap.appendChild(trk);
+  if(items.length>1){
+    var dots=document.createElement('div');dots.className='pts';dots.setAttribute('aria-hidden','true');
+    items.forEach(function(_,i){dots.appendChild(document.createElement('i'))});wrap.appendChild(dots);
+    var arrow=function(cls,lab,d,dir){var b=document.createElement('button');b.type='button';b.className='fl '+cls;b.setAttribute('aria-label',lab);b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="'+d+'"/></svg>';b.addEventListener('click',function(){trk.scrollBy({left:dir*trk.clientWidth,behavior:RM?'auto':'smooth'})});return b};
+    wrap.appendChild(arrow('p','Foto anterior','M15 5l-7 7 7 7',-1));wrap.appendChild(arrow('n','Foto siguiente','M9 5l7 7-7 7',1));
+    var upd=function(){var i=Math.round(trk.scrollLeft/Math.max(1,trk.clientWidth));[].forEach.call(dots.children,function(d,k){d.classList.toggle('on',k===i)})};
+    trk.addEventListener('scroll',upd,{passive:true});upd();
+    trk.addEventListener('keydown',function(e){if(e.key==='ArrowRight'){e.preventDefault();e.stopPropagation();trk.scrollBy({left:trk.clientWidth,behavior:RM?'auto':'smooth'})}else if(e.key==='ArrowLeft'){e.preventDefault();e.stopPropagation();trk.scrollBy({left:-trk.clientWidth,behavior:RM?'auto':'smooth'})}});
+    /* arrastre con ratón */
+    var down=false,sx=0,sl=0;
+    trk.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse'){down=true;sx=e.clientX;sl=trk.scrollLeft;trk.style.scrollSnapType='none'}});
+    window.addEventListener('pointermove',function(e){if(down)trk.scrollLeft=sl-(e.clientX-sx)});
+    window.addEventListener('pointerup',function(){if(down){down=false;trk.style.scrollSnapType='';var i=Math.round(trk.scrollLeft/trk.clientWidth);trk.scrollTo({left:i*trk.clientWidth,behavior:RM?'auto':'smooth'})}});
+  }
+  return wrap}
+/* iconos de anuncio */
+var ICON={
+doll:'<svg viewBox="0 0 100 120" aria-hidden="true"><circle cx="50" cy="26" r="18" fill="#f1c7a0"/><path d="M30 28c0-26 40-26 40 0-6-10-34-10-40 0z" fill="#f2b84b"/><path d="M26 110l10-60h28l10 60z" fill="#fff"/><path d="M36 50h28l-4 22H40z" fill="#ff6aa8"/><polygon points="50,60 54,70 64,70 56,76 59,86 50,80 41,86 44,76 36,70 46,70" fill="#f2b84b"/></svg>',
+ticket:'<svg viewBox="0 0 120 80" aria-hidden="true"><rect x="6" y="8" width="108" height="64" rx="8" fill="#fff"/><rect x="6" y="8" width="108" height="16" rx="8" fill="#d93a3a"/><text x="60" y="56" text-anchor="middle" font-family="Bungee,sans-serif" font-size="22" fill="#262445">00000</text><circle cx="6" cy="40" r="7" fill="#1f7a46"/><circle cx="114" cy="40" r="7" fill="#1f7a46"/></svg>',
+almendro:'<svg viewBox="0 0 140 100" aria-hidden="true"><path d="M6 94C40 80 70 60 130 12" stroke="#7b4a26" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M60 66c4-18 14-26 28-32" stroke="#7b4a26" stroke-width="5" fill="none" stroke-linecap="round"/><g fill="#ffe3ee" stroke="#f4a6c2" stroke-width="2"><circle cx="38" cy="78" r="9"/><circle cx="62" cy="58" r="10"/><circle cx="90" cy="32" r="10"/><circle cx="112" cy="20" r="8"/><circle cx="86" cy="58" r="8"/></g><g fill="#f2b84b"><circle cx="38" cy="78" r="3"/><circle cx="62" cy="58" r="3"/><circle cx="90" cy="32" r="3"/><circle cx="112" cy="20" r="3"/><circle cx="86" cy="58" r="3"/></g></svg>',
+zambomba:'<svg viewBox="0 0 100 120" aria-hidden="true"><ellipse cx="50" cy="34" rx="32" ry="10" fill="#e9c98a"/><path d="M18 34v48c0 6 14 12 32 12s32-6 32-12V34c0 6-14 10-32 10S18 40 18 34z" fill="#b8651e"/><path d="M18 52c0 6 14 10 32 10s32-4 32-10M18 70c0 6 14 10 32 10s32-4 32-10" stroke="#f2b84b" stroke-width="3" fill="none"/><rect x="47" y="2" width="6" height="34" rx="3" fill="#7b4a26"/><circle cx="50" cy="4" r="6" fill="#d93a3a"/></svg>',
+cava:'<svg viewBox="0 0 120 120" aria-hidden="true"><path d="M30 20h20l-4 40a6 6 0 0 1-12 0zM70 20h20l-4 40a6 6 0 0 1-12 0z" fill="#fff5c9" stroke="#fff" stroke-width="2" transform="rotate(-10 60 60)"/><circle cx="26" cy="14" r="4" fill="#fff" opacity=".8"/><circle cx="96" cy="22" r="5" fill="#fff" opacity=".8"/><circle cx="60" cy="10" r="3" fill="#fff" opacity=".8"/><rect x="48" y="62" width="24" height="52" rx="8" fill="#1f5a36"/><rect x="54" y="44" width="12" height="22" fill="#1f5a36"/><rect x="52" y="38" width="16" height="10" rx="3" fill="#f2b84b"/></svg>'};
+/* ficha */
+function ficha(c,i){
+  var f=$('ficha');f.classList.remove('cambia');void f.offsetWidth;f.classList.add('cambia');
+  $('f-n').textContent=pad2(i+1);$('f-t').textContent=c.t;$('f-g').textContent=c.g;$('f-d').textContent=c.d;
+  var ch=$('f-curso');ch.hidden=true}
+/* canal */
+function render(i){
+  var c=CH[i];carBox.innerHTML='';vid.querySelectorAll('.ad,.carta,.slog,.pub,.cuenta,.msg').forEach(function(n){n.remove()});
+  clearInterval(cdT);vid.classList.toggle('isad',c.m==='ad');
+  if(c.m==='car'||c.m==='pol'||c.m==='phone'){carBox.appendChild(mkCar(c.p,c.m,i!==0))}
+  else if(c.m==='card'){var a2=document.createElement('div');a2.className='ad';a2.style.background=c.ad.bg;a2.innerHTML=ICON[c.ad.ic]+'<div class="marca">'+c.ad.n+'</div><div class="slogan">'+c.ad.s+'</div>';vid.appendChild(a2)}
+  else if(c.m==='ad'){
+    if(c.p&&c.p.length){carBox.appendChild(mkCar(c.p,'car',true))}
+    else{var a=document.createElement('div');a.className='ad';a.style.background=c.ad.bg;a.innerHTML=ICON[c.ad.ic]+'<div class="marca">'+c.ad.n+'</div><div class="slogan">'+c.ad.s+'</div>';vid.appendChild(a)}
+    var p=document.createElement('div');p.className='pub';p.textContent='PUBLICIDAD · PARODIA';vid.appendChild(p);
+    var cu=document.createElement('div');cu.className='cuenta';cu.setAttribute('aria-hidden','true');cu.textContent='10';vid.appendChild(cu);
+    if(c.p&&c.p.length){var sg=document.createElement('div');sg.className='slog';sg.innerHTML='Parodia escolar · '+c.ad.n.replace('<br>',' ');vid.appendChild(sg)}
+    if(!RM){var n=10;cdT=setInterval(function(){n=n<=1?10:n-1;cu.textContent=n},1000)}
+  }else{
+    var ct=document.createElement('div');ct.className='carta';ct.innerHTML='<div><b>CEIP TV</b>Sin señal: falta la foto de esta actuación</div>';vid.appendChild(ct)}
+  tk.textContent=c.k.join('   ✦   ');tk.style.setProperty('--d',Math.max(20,tk.textContent.length*.2)+'s');
+  osd.textContent=pad2(i+1);osd.classList.remove('off2');clearTimeout(osdT);osdT=setTimeout(function(){osd.classList.add('off2')},2200);
+  root.style.setProperty('--blink',c.bl);root.style.setProperty('--glow',c.gl);
+  document.querySelectorAll('[data-n]').forEach(function(b){b.setAttribute('aria-pressed',(+b.dataset.n-1)===i)});
+  ficha(c,i);$('k1').style.transform='rotate('+(i*30)+'deg)';$('k2').style.transform='rotate('+(-i*24)+'deg)';
+  markEpg()}
+/* ruido */
+var ctx=noise.getContext('2d'),nT=0;
+function snow(ms,done){
+  if(RM){done();return}
+  noise.hidden=false;var t0=performance.now();
+  (function f(){var im=ctx.createImageData(160,107),d=im.data;for(var k=0;k<d.length;k+=4){var v=Math.random()*255|0;d[k]=d[k+1]=d[k+2]=v;d[k+3]=255}ctx.putImageData(im,0,0);
+    if(performance.now()-t0<ms)nT=requestAnimationFrame(f);else{noise.hidden=true;done()}})()}
+function go(i,silent){
+  if(!on){power(true,i);return}
+  i=(i+CH.length)%CH.length;closeEpg();cur=i;
+  snow(300,function(){render(i)})}
+function power(v,i){
+  if(v){on=true;off.hidden=true;vid.hidden=false;vid.classList.remove('enc');void vid.offsetWidth;vid.classList.add('enc');
+    cur=(typeof i==='number')?i:0;snow(360,function(){render(cur)});render(cur);
+    $('pwr').setAttribute('aria-pressed','true')}
+  else{on=false;cancelAnimationFrame(nT);noise.hidden=true;vid.hidden=true;off.hidden=false;closeEpg();clearInterval(cdT);
+    $('f-n').textContent='—';$('f-t').textContent='Enciende la tele';$('f-g').textContent='Pulsa el botón rojo o el del mando.';$('f-d').textContent='La cena de Nochebuena ya está en la mesa. Falta lo mejor: ¿qué echan esta noche?';$('f-curso').hidden=true;
+    document.querySelectorAll('[data-n]').forEach(function(b){b.setAttribute('aria-pressed','false')});root.style.setProperty('--blink','2.4s')}}
+/* guía */
+function buildEpg(){
+  epg.innerHTML='<h3><span>Guía CEIP TV</span><button type="button" id="epgx">Cerrar ✕</button></h3><ul></ul>';
+  var ul=epg.querySelector('ul');
+  CH.forEach(function(c,i){var li=document.createElement('li'),b=document.createElement('button');b.type='button';b.innerHTML='<span class="n">'+pad2(i+1)+'</span><span class="h">'+c.h+'</span><span>'+c.t+'</span><span class="tag'+(c.p&&c.p.length?' foto':'')+'">'+(c.p&&c.p.length?'Fotos':'Directo')+'</span>';b.addEventListener('click',function(){vibra();go(i)});li.appendChild(b);ul.appendChild(li)});
+  $('epgx').addEventListener('click',closeEpg)}
+function markEpg(){epg.querySelectorAll('li button').forEach(function(b,i){b.setAttribute('aria-current',i===cur?'true':'false')})}
+function openEpg(){if(!on)return;epg.hidden=false;var b=epg.querySelector('li button[aria-current="true"]')||epg.querySelector('li button');if(b)b.focus()}
+function closeEpg(){epg.hidden=true}
+buildEpg();
+/* acciones del mando */
+mando.addEventListener('click',function(e){var b=e.target.closest('[data-a]');if(!b)return;vibra();var a=b.dataset.a;
+  if(a==='pwr')power(!on);else if(a==='up')go(cur+1);else if(a==='dn')go(cur-1);else if(a==='guia')(epg.hidden?openEpg():closeEpg())});
+$('pwr').addEventListener('click',function(){vibra();power(true)});
+/* teclado */
+document.addEventListener('keydown',function(e){
+  if(e.ctrlKey||e.metaKey||e.altKey)return;var k=e.key,t=e.target;
+  if(k==='Escape'){closeEpg();return}
+  if(/^[0-9]$/.test(k)&&!/INPUT|TEXTAREA/.test(t.tagName)){buf+=k;clearTimeout(bufT);
+    var n=parseInt(buf,10);if(buf.length>=2||n>1){var m=n;buf='';if(m>=1&&m<=12){vibra();go(m-1)}}else{bufT=setTimeout(function(){var m=parseInt(buf,10);buf='';if(m>=1&&m<=12){vibra();go(m-1)}},750)}return}
+  if(k==='+'||k==='PageUp'){go(cur+1);return}if(k==='-'||k==='PageDown'){go(cur-1);return}
+  if(k==='g'||k==='G'){epg.hidden?openEpg():closeEpg();return}if(k==='p'||k==='P'){power(!on);return}
+  var inTv=t.closest&&(t.closest('.tvwrap')||t.closest('.mando'));
+  if(inTv&&!t.classList.contains('trk')){
+    if(k==='ArrowUp'||k==='ArrowRight'){e.preventDefault();go(cur+1)}else if(k==='ArrowDown'||k==='ArrowLeft'){e.preventDefault();go(cur-1)}}});
+/* gesto táctil: deslizar la ficha cambia de canal */
+(function(){var f=$('ficha'),x0=null,y0=0;
+  f.addEventListener('touchstart',function(e){x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+  f.addEventListener('touchend',function(e){if(x0===null)return;var dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;x0=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.5){vibra();go(cur+(dx<0?1:-1))}},{passive:true})})();
+/* carrusel del salón + mosaico */
+(function(){var s=$('salonCar');var items=SAL.map(function(f){return{f:f,a:PH[f]}});s.appendChild(mkCar(items,'car',true));
+  var m=$('mos');ALL.forEach(function(f,i){var fg=document.createElement('figure');fg.style.setProperty('--i',i);var im=document.createElement('img');im.src='img/'+f+'.jpg';im.alt=PH[f];im.width=SZ[f][0];im.height=SZ[f][1];im.loading='lazy';im.decoding='async';fg.appendChild(im);m.appendChild(fg)})})();
+/* última hora del salón al cargar y encendido con la guía */
+})();
+
+</script>
+</body></html>
